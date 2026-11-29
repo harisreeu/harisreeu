@@ -7,11 +7,8 @@ I've worked on machine learning research involving emotion classification in lar
 Currently exploring:
 
 -Machine Learning & Data Science
-
 -Engineering and Operations Research
-
 -App Development with Swift / SwiftUI
-
 -Data Analysis and Computational Problem-Solving
 
 Always learning, experimenting, and building something new.
